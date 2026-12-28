@@ -1,0 +1,376 @@
+[
+ {
+  "id": "sidestep",
+  "kind": "tip",
+  "tags": [
+   "combat_duel"
+  ],
+  "title": "Schiva di lato e colpisci il fianco",
+  "text": "Perfect dodge laterale, poi attacca prima che si giri: da fianco e schiena non può pararti.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/New_Player_Help"
+ },
+ {
+  "id": "feint",
+  "kind": "tip",
+  "tags": [
+   "combat_duel"
+  ],
+  "title": "Finta all'ultimo istante",
+  "text": "Carica l'attacco e cambia lato appena prima di rilasciare. Bastano pochi decimi.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/New_Player_Help"
+ },
+ {
+  "id": "noripost",
+  "kind": "tip",
+  "tags": [
+   "combat_duel"
+  ],
+  "title": "Il contrattacco ti punisce? Smetti",
+  "text": "Fai il perfect block, recupera stamina e attacca dopo. Le fonti non concordano sulle riposte.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/New_Player_Help"
+ },
+ {
+  "id": "masterstrike",
+  "kind": "tip",
+  "tags": [
+   "combat_duel"
+  ],
+  "title": "Vai a prendere il Master Strike",
+  "text": "Tomcat, Nomad Camp a ovest di casa di Bozhena: pagalo e battilo in duello. Serve la spada.",
+  "src": "https://www.method.gg/kcd2/7-essential-combat-tips-for-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "lockon",
+  "kind": "tip",
+  "tags": [
+   "combat_group"
+  ],
+  "title": "Aggancia il bersaglio prima di colpire",
+  "text": "Senza lock-on c'è un ritardo fra un attacco e l'altro: lo spam non funziona.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/Patch_Notes"
+ },
+ {
+  "id": "space",
+  "kind": "tip",
+  "tags": [
+   "combat_group"
+  ],
+  "title": "Crea spazio PRIMA di essere colpito",
+  "text": "Una volta colpito rallenti e non riesci più a sganciarti. Arretra e affrontane uno alla volta.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/Patch_Notes"
+ },
+ {
+  "id": "blunt",
+  "kind": "tip",
+  "tags": [
+   "combat_duel"
+  ],
+  "title": "Contro l'armatura usa la mazza",
+  "text": "Maglia e piastre soffrono mazze e martelli. Portane una per i corazzati.",
+  "src": "https://www.method.gg/kcd2/armor-explained-best-early-game-builds"
+ },
+ {
+  "id": "layers",
+  "kind": "tip",
+  "tags": [
+   "combat_duel",
+   "combat_group",
+   "health"
+  ],
+  "title": "Armatura a strati",
+  "text": "Cuffia sotto l'elmo, gambeson sotto il busto. Prima migliora il torso, poi la testa.",
+  "src": "https://www.method.gg/kcd2/armor-explained-best-early-game-builds"
+ },
+ {
+  "id": "pouch",
+  "kind": "tip",
+  "tags": [
+   "combat_group",
+   "combat_duel",
+   "health"
+  ],
+  "title": "Pozioni nel borsello prima di entrare",
+  "text": "Assegna le pozioni agli slot del borsello: le usi in pieno combattimento.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/Combat"
+ },
+ {
+  "id": "lure",
+  "kind": "tip",
+  "tags": [
+   "bandit_camp",
+   "combat_group"
+  ],
+  "title": "Tirane fuori uno alla volta",
+  "text": "Frecce o sassi per attirare le guardie una per una. Alcune si arrendono.",
+  "src": "https://www.method.gg/kcd2/top-5-early-game-weapons-and-where-to-find-them-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "poisonarrow",
+  "kind": "tip",
+  "tags": [
+   "bandit_camp",
+   "archer",
+   "combat_group"
+  ],
+  "title": "Frecce avvelenate",
+  "text": "Il veleno rende meglio sulle armi che nel cibo, soprattutto sulle frecce. Herbalist Barnaby lo vende.",
+  "src": "https://www.method.gg/kcd2/using-poison-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "avoid",
+  "kind": "tip",
+  "tags": [
+   "travel",
+   "combat_group"
+  ],
+  "title": "Agguato in viaggio: evitalo",
+  "text": "Se sei ferito scegli 'avoid': mostra la probabilità. Se fallisce, combatti.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/New_Player_Help"
+ },
+ {
+  "id": "torch",
+  "kind": "tip",
+  "tags": [
+   "theft"
+  ],
+  "title": "Di notte in città, torcia accesa",
+  "text": "Senza torcia le guardie ti creano problemi.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/Combat"
+ },
+ {
+  "id": "guards",
+  "kind": "tip",
+  "tags": [
+   "theft"
+  ],
+  "title": "Non scappare dalle guardie",
+  "text": "Se corri ti attaccano. Paga, accetta la pena o convincili.",
+  "src": "https://kingdomcomedeliverance2.wiki.fextralife.com/New_Player_Help"
+ },
+ {
+  "id": "lockpick",
+  "kind": "tip",
+  "tags": [
+   "lockpicking"
+  ],
+  "title": "Scasso: segui l'oro",
+  "text": "Il cursore diventa dorato sul punto giusto: tienilo lì mentre ruoti. Se si spegne il grimaldello salta, e fa rumore.",
+  "src": "https://www.method.gg/kcd2/lockpicking-and-stealth-101-the-best-build-to-avoid-guards-and-crack-any-chest"
+ },
+ {
+  "id": "quiet",
+  "kind": "tip",
+  "tags": [
+   "stealth",
+   "bandit_camp"
+  ],
+  "title": "Stealth: panno, notte, piano B",
+  "text": "Armatura di stoffa e di notte ti vedono molto meno. Serve un pugnale per uccidere e può fallire.",
+  "src": "https://www.method.gg/kcd2/lockpicking-and-stealth-101-the-best-build-to-avoid-guards-and-crack-any-chest"
+ },
+ {
+  "id": "outfit",
+  "kind": "tip",
+  "tags": [
+   "combat_group",
+   "combat_duel"
+  ],
+  "title": "Cambia set PRIMA",
+  "text": "Salva un set da combattimento: non puoi cambiarlo a rissa iniziata.",
+  "src": "https://www.method.gg/kcd2/armor-explained-best-early-game-builds"
+ },
+ {
+  "id": "heal",
+  "kind": "tip",
+  "tags": [
+   "health"
+  ],
+  "title": "La vita massima non torna con le pozioni",
+  "text": "Dormi nel tuo letto o vai alla bathhouse per recuperarla del tutto.",
+  "src": "https://www.method.gg/kcd2/how-to-heal-in-kingdom-come-deliverance-2-make-healing-potions-without-a-recipe"
+ },
+ {
+  "id": "axe",
+  "kind": "drop",
+  "tags": [
+   "general",
+   "combat_duel"
+  ],
+  "title": "Skalitz Axe gratis",
+  "text": "Da Troskowitz al confine sud-ovest: cascina con panca accanto a una grande apertura, sul tavolo in fondo vicino al martello.",
+  "src": "https://www.method.gg/kcd2/top-5-early-game-weapons-and-where-to-find-them-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "bow",
+  "kind": "drop",
+  "tags": [
+   "archer",
+   "general"
+  ],
+  "title": "Arco e frecce gratis",
+  "text": "'Target on a tree', lungo la strada a nord-ovest di Troskowitz. Vicino c'è anche il libro di Marksmanship.",
+  "src": "https://www.method.gg/kcd2/early-game-groschen-guide"
+ },
+ {
+  "id": "thief",
+  "kind": "drop",
+  "tags": [
+   "bandit_camp",
+   "general",
+   "money"
+  ],
+  "title": "Set d'armatura dal ladro di Zhelejov",
+  "text": "Campo nel bosco a sud di Zhelejov: allontana il cane, stordisci il ladro da dietro, prendi la chiave del baule.",
+  "src": "https://www.method.gg/kcd2/armor-explained-best-early-game-builds"
+ },
+ {
+  "id": "hunters",
+  "kind": "drop",
+  "tags": [
+   "bandit_camp",
+   "money"
+  ],
+  "title": "Treasure Hunters' Camp",
+  "text": "A ovest dell'Alchemist Hut, oltre il prato di Bozhena: pugnale, spada da vendere, vanga, oro nelle fosse.",
+  "src": "https://www.method.gg/kcd2/top-5-early-game-weapons-and-where-to-find-them-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "drowner",
+  "kind": "drop",
+  "tags": [
+   "money"
+  ],
+  "title": "Mappa dell'annegato: 125 groschen",
+  "text": "Riva sud del Rocktower Pond, segui l'acqua fino al lato opposto alla capanna: vaso marrone interrato.",
+  "src": "https://www.method.gg/kcd2/drowners-map-location-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "vidlak",
+  "kind": "drop",
+  "tags": [
+   "money"
+  ],
+  "title": "Tesoro di Vidlak: 300 + crocifisso d'oro",
+  "text": "Mappa dai banditi sulla scogliera a nord di Tachov. Fiume a ovest, albero caduto, poi a sud-est il baule.",
+  "src": "https://www.method.gg/kcd2/vidlak-bandits-map-location-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "speechbook",
+  "kind": "drop",
+  "tags": [
+   "general"
+  ],
+  "title": "Libro di Speech",
+  "text": "Su una panca di legno in fondo a un campo a nord-est di Troskowitz.",
+  "src": "https://www.method.gg/kcd2/best-perks-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "scholarbook",
+  "kind": "drop",
+  "tags": [
+   "general"
+  ],
+  "title": "Libro di Scholarship sotto la roccia",
+  "text": "'Chapel in the rocks': porta la vanga, sposta la roccia e scava.",
+  "src": "https://www.method.gg/kcd2/best-perks-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "nests",
+  "kind": "drop",
+  "tags": [
+   "money"
+  ],
+  "title": "Nidi a sassate",
+  "text": "Accovacciato, tira sassi ai nidi: a volte cadono distintivi e dadi da vendere.",
+  "src": "https://www.method.gg/kcd2/early-game-groschen-guide"
+ },
+ {
+  "id": "diehard",
+  "kind": "power",
+  "tags": [
+   "health",
+   "combat_duel",
+   "combat_group"
+  ],
+  "title": "Perk Die Hard",
+  "text": "Un colpo mortale ti lascia invece al 25% di vita, poi va in ricarica.",
+  "src": "https://www.method.gg/kcd2/best-perks-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "shrine",
+  "kind": "power",
+  "tags": [
+   "health",
+   "combat_group",
+   "combat_duel"
+  ],
+  "title": "Prega ai santuari",
+  "text": "Con Fundamentals of Theology I: protezione dal colpo mortale per qualche ora.",
+  "src": "https://www.method.gg/kcd2/how-to-heal-in-kingdom-come-deliverance-2-make-healing-potions-without-a-recipe"
+ },
+ {
+  "id": "neversurrender",
+  "kind": "power",
+  "tags": [
+   "health",
+   "combat_group"
+  ],
+  "title": "Never Surrender + Thick-Blooded",
+  "text": "+25 armatura sotto 25 di vita, e sanguini molto più lentamente.",
+  "src": "https://www.method.gg/kcd2/how-to-heal-in-kingdom-come-deliverance-2-make-healing-potions-without-a-recipe"
+ },
+ {
+  "id": "headperk",
+  "kind": "power",
+  "tags": [
+   "combat_group",
+   "combat_duel"
+  ],
+  "title": "Perk Head Protection",
+  "text": "+20% di assorbimento dell'elmo. Prendilo finché l'elmo è scarso.",
+  "src": "https://www.method.gg/kcd2/7-essential-combat-tips-for-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "marigold",
+  "kind": "power",
+  "tags": [
+   "health"
+  ],
+  "title": "Marigold Decoction senza comprare la ricetta",
+  "text": "Acqua, 1 ortica, 2 calendule pestate da parte; 5 soffi, bolli 2 clessidre, aggiungile a fine seconda.",
+  "src": "https://www.method.gg/kcd2/how-to-heal-in-kingdom-come-deliverance-2-make-healing-potions-without-a-recipe"
+ },
+ {
+  "id": "schnapps",
+  "kind": "power",
+  "tags": [
+   "health",
+   "combat_duel"
+  ],
+  "title": "Saviour Schnapps fatta in casa",
+  "text": "Vino, ortica 2 clessidre, poi belladonna pestata 1 clessidra. Cura e salva.",
+  "src": "https://www.method.gg/kcd2/how-to-heal-in-kingdom-come-deliverance-2-make-healing-potions-without-a-recipe"
+ },
+ {
+  "id": "lullaby",
+  "kind": "power",
+  "tags": [
+   "stealth",
+   "bandit_camp"
+  ],
+  "title": "Veleni: Bane e Lullaby",
+  "text": "Bane toglie vita, Lullaby abbassa percezione ed energia. Barnaby vende le ricette, vicino a Trosky.",
+  "src": "https://www.method.gg/kcd2/using-poison-in-kingdom-come-deliverance-2"
+ },
+ {
+  "id": "localhero",
+  "kind": "power",
+  "tags": [
+   "general",
+   "money"
+  ],
+  "title": "Perk Local Hero",
+  "text": "+2 a Strength, Agility, Vitality e Speech dove la reputazione è almeno 60.",
+  "src": "https://www.method.gg/kcd2/best-perks-in-kingdom-come-deliverance-2"
+ }
+]

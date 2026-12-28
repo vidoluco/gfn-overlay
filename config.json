@@ -1,0 +1,38 @@
+{
+  "browsers": [
+    "Brave Browser",
+    "Google Chrome",
+    "Safari"
+  ],
+  "native_apps": [
+    "GeForceNOW",
+    "Boosteroid"
+  ],
+  "titles": [
+    "Amazon Luna",
+    "Boosteroid",
+    "GeForce NOW",
+    "Xbox Cloud",
+    "Xbox Play",
+    "Kingdom Come"
+  ],
+  "death_phrases": [
+    "you died",
+    "you are dead",
+    "game over",
+    "sei morto",
+    "henry is dead",
+    "henry è morto"
+  ],
+  "scan_seconds": 1.5,
+  "card_seconds": 25,
+  "ai_cooldown_seconds": 45,
+  "death_prefixes": [
+    "you have died",
+    "you have bled to death",
+    "you have starved to death",
+    "you have fallen to your death",
+    "you have been executed",
+    "game over"
+  ]
+}

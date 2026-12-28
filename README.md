@@ -1,100 +1,50 @@
-# GFN Overlay
+# Coach KCD2
 
-A minimal AI gaming assistant overlay for macOS. Captures screen frames and sends them to a local vision LLM (via [LM Studio](https://lmstudio.ai/)) for real-time gameplay tips.
+Overlay per macOS che aiuta nei punti difficili di Kingdom Come: Deliverance II giocato in streaming
+(Amazon Luna, Boosteroid, GeForce NOW, Xbox Cloud). Legge solo la finestra del gioco e **non invia
+nessun input**.
 
-> **Note:** Currently macOS-only (tested on Apple Silicon / M4 Pro). Contributions to add Linux and Windows support are very welcome!
+## Avvio
 
-![Python](https://img.shields.io/badge/python-3.9+-blue) ![macOS](https://img.shields.io/badge/platform-macOS-lightgrey) ![License](https://img.shields.io/badge/license-MIT-green)
+    ./run.sh
 
-## What It Does
+Il terminale che lo lancia deve avere il permesso "Registrazione schermo". Si chiude da "⚔︎ Coach" nella
+barra dei menu, o con Ctrl+C.
 
-- Captures your screen at configurable FPS using `mss` or Apple CoreGraphics
-- Sends frames to a local vision model via LM Studio's OpenAI-compatible API
-- Displays concise gameplay tips in a small, always-on-top translucent overlay
-- Designed for cloud gaming (GeForce NOW, Xbox Cloud Gaming, etc.) but works with any game
+## Isola sul notch
 
-## Controls
+Col gioco davanti compare "⚔︎ ⌘H" accanto al notch. **⌘H** la apre e la richiude; i consigli automatici
+la aprono da soli per 25 secondi. ⌘H è agganciata solo col gioco in primo piano: altrove resta
+"Nascondi" di macOS.
 
-| Shortcut | Action |
-|----------|--------|
-| `Cmd+Shift+G` | Toggle overlay visibility |
-| `Cmd+Shift+R` | Start/stop recording & analysis |
-| `Cmd+Shift+Q` | Quit |
+## Comandi (tieni premuto View sul pad Xbox)
 
-## Setup
+| Tasto | Azione |
+|---|---|
+| Y | Aiuto adesso |
+| X | Golden drop successivo |
+| B | Power-up successivo |
+| A | Chiudi |
+| Menu | "Questa è la schermata di morte" (da fare alla prima morte) |
 
-### Prerequisites
+Il gioco riceve comunque questi tasti. Le stesse azioni sono nel menu "⚔︎ Coach".
 
-- **macOS** (Apple Silicon recommended)
-- **Python 3.9+**
-- **[LM Studio](https://lmstudio.ai/)** with a vision model loaded and the local API server running on port 1234
+## Come funziona
 
-### Install
+Ogni 1,5 s, solo se la finestra davanti è un gioco (`config.json`), la legge con l'OCR di Apple.
+Dopo due morti in 10 minuti, o su richiesta, manda due fotogrammi a `claude -p` (modello `haiku`,
+login personale claude.ai, consuma la quota dell'abbonamento; Vertex è escluso). Il modello sceglie
+solo quali schede di `cards.json` mostrare, non scrive consigli. `COACH_AI=0 ./run.sh` lo disattiva.
 
-```bash
-git clone https://github.com/vidoluco/gfn-overlay.git
-cd gfn-overlay
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
+## Schede
 
-### Run
+Scritte da guide di method.gg e dal wiki Fextralife di inizio 2025: molte hanno una sola fonte e le
+patch successive possono averle cambiate. Ogni scheda ha il link in `src`.
 
-```bash
-python3 overlay.py
-```
+## Test
 
-Or use the launcher script:
+    uv run --with-requirements requirements.txt --with pytest pytest -q test_coach.py
 
-```bash
-chmod +x run.sh
-./run.sh
-```
+## Progetti simili
 
-## Architecture
-
-| File | Purpose |
-|------|---------|
-| `overlay.py` | Main entry point, Tkinter overlay UI, hotkey handling |
-| `capture.py` | Screen capture with two backends: `mss` (default) and CoreGraphics region |
-| `vision_provider.py` | Thread-safe vision LLM client, captures frames and queries the model |
-| `mock_server.py` | Mock LM Studio server for testing without a real model |
-| `simulate.py` | Simulation/testing utilities |
-
-## Configuration
-
-Edit the `VISION_CONFIG` in `overlay.py`:
-
-```python
-VISION_CONFIG = VisionConfig(
-    api_url="http://localhost:1234/v1/chat/completions",
-    fps=8,                # frames analyzed per second
-    frame_buffer_size=2,  # frames sent per request
-    capture_scale=0.25,   # downscale factor (lower = faster)
-    jpeg_quality=35,      # JPEG quality (lower = smaller payload)
-    max_tokens=200,
-    temperature=0.3,
-)
-```
-
-### Capture Backends
-
-- **mss** (default): Full-screen capture, ~90ms per frame on M4 Pro
-- **CoreGraphics region**: Center-region capture, ~40ms per frame (requires `pyobjc-framework-Quartz`)
-
-## Contributing
-
-This project is in early stages and there's a lot of room to improve it:
-
-- **Linux/Windows support** -- the capture and overlay layers need platform-specific backends
-- **Better vision models** -- test with different LM Studio models and share what works
-- **Performance tuning** -- optimize for different hardware
-- **Game-specific prompts** -- contribute system prompts tailored to specific games
-- **UI improvements** -- themes, resizing, positioning options
-
-Feel free to open an issue to discuss ideas or submit a pull request. All contributions welcome!
-
-## License
-
-MIT
+[CoachHUD](https://github.com/blastbeng/coachhud) (MIT) è il più vicino, ma è solo per Windows e Linux.
